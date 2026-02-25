@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nabu Gardens - Lusaka's Premier Garden Center</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo"> <img src="Images/WhatsApp%20Image%202026-02-23%20at%2012.01.57%20PM.jpeg" width="50p" height="50p" alt="">       Nabu Gardens</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+           <center> <h1>Discover Serenity at Nabu Gardens</h1>
+            <p>Welcome to Nabu Gardens! Escape the hustle and bustle and immerse yourself in the tranquility of nature at Nabu Gardens. Our charming farmhouse lodging offers a peaceful retreat where you can relax, unwind, and experience the beauty of rural life. Whether you're looking for a quiet getaway, a cozy stay with loved ones, or a refreshing countryside adventure, Nabu Gardens is your perfect home away from home. Book your stay today and discover the simple joys of farm life!</p>
+            <a href="#services" class="cta-button">Explore Services</a></center>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <h2>Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>🔥 Braai & BBQ Areas</h3>
+                <p>Grill and chill with the freshest farm meat..</p>
+            </div>
+            <div class="service-card">
+                <h3>
+🍳 Cultural & Culinary Adventures </h3>
+                <p>Cooking Tours – Shop, cook, and learn to prepare authentic traditional meals with a local twist.</p>
+            </div>
+            <div class="service-card">
+                <h3>Village Visits</h3>
+                <p>Explore the vibrant culture and lifestyle of the Toka-Leya people with a guided tour to Bene Mukuni Village.        </p>
+            </div> 
+            <div class="service-card">
+                <h3>🐐 Animal Encounters</h3>
+                <p>Pet, feed, and learn about our farm animals.   </p>
+            </div>
+            <div class="service-card">
+                <h3>🎣 Fish Pond Feeding</h3>
+                <p>A favorite for kids and adults alike!   </p>
+            </div>
+            <div class="service-card">
+                <h3>🌱 Interactive Farming</h3>
+                <p>Roll up your sleeves and join in on our sustainable farming practices     </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <h2>Gallery</h2>
+        <div class="gallery-grid">
+            <img src="Images/2024-06-10.jpg" alt="Garden 1" onclick="openModal(this)">
+            <img src="Images/2024-06-10.jpg" alt="Garden 2" onclick="openModal(this)">
+            <img src="Images/2024-06-10.jpg" alt="Garden 3" onclick="openModal(this)">
+            <img src="Images/2024-06-10.jpg" alt="Garden 4" onclick="openModal(this)">
+        </div>
+        <div id="modal" class="modal">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <img class="modal-content" id="modal-img">
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Nabu Gardens</h2>
+        <p>Discover the Charm of Countryside Living at Nabu Gardens – Your Ultimate Farm Escape! 🌾✨ <br>
+
+Ready to trade the hustle of city life for the serenity of the countryside? Welcome to Nabu Gardens, your ideal getaway where fresh air, natural beauty, and authentic farm life come together to offer an unforgettable experience.<br>
+
+🌿 Breathe in the Freshness of Farm Life<br>
+Step into a world where you’re greeted by the gentle clucking of chickens, the soft bleats of goats, and the soothing sounds of nature. At Nabu Gardens, our vibrant farm is home to friendly pigs, goats, chickens, guinea fowls, turkeys, ducks, and even fish – all waiting to make your stay extra special. Whether you’re petting animals, helping out with farm chores, or soaking in the rustic charm, there’s always something magical happening here.<br>
+
+🍽️ Farm-to-Table Fresh – Taste the Difference<br>
+Get ready for a culinary experience rooted in freshness and flavor. At Nabu Gardens, every dish is a celebration of what the land provides – think succulent farm-raised meats, fresh eggs, and traditional recipes made with love. From hearty breakfasts to sizzling braais under the stars, our meals are a true farm-to-fork delight.<br>
+
+🌅 Perfect Setting for A Bene Mukuni Gateaway🍃<br>
+Looking for a peaceful spot to unwind with family or close friends? Our cozy outdoor space at Nabu Gardens is perfect for small family outings, intimate get-togethers, or a relaxing weekend braai. Surrounded by beautiful scenery and the calm of countryside life, it’s the ideal place to kick back, connect, and enjoy the simple pleasures of nature.<br>
+
+🐓 Farm Fun for All Ages<br>
+There’s never a dull moment with our exciting range of activities:<br>
+
+
+📸 Insta-Worthy Scenery – Picture-perfect backdrops for your memories.<br>
+
+
+🌻 Reconnect, Recharge, Rejoice<br>
+Whether you’re seeking relaxation, a hands-on farm adventure, or a unique cultural experience, Nabu Gardens is your perfect countryside escape.<br>
+
+📆 Book your stay today and experience where nature meets comfort, and every moment becomes a memory.<br>
+
+📍 Visit us at Nabu Gardens – A Place to Breathe, Taste, and Explore.</p><br>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Get in Touch</h2>
+        <form id="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <div class="contact-info">
+            <p>📍 Lusaka, Zambia</p>
+            <p>📞 +260 973874700</p>
+            <p>✉️ info@nabugardens.co.zm</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Nabu Gardens. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
